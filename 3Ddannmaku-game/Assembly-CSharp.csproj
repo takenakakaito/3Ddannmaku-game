@@ -61,16 +61,17 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\Speed.cs" />
     <Compile Include="Assets\T.K.Folder\Scripts\BossCon.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\Hannsya.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\Kuubaku.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\Kuubaku.cs" />
     <Compile Include="Assets\T.K.Folder\Scripts\EnemyCon.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\homing.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\Kantuu.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\Hannsya.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\Nomal.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\Nomal.cs" />
-    <Compile Include="Assets\T.K.Folder\Scripts\Buller\dekadeka.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\homing.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\dekadeka.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\Kantuu.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\PlayerLife.cs" />
+    <Compile Include="Assets\T.K.Folder\Scripts\Bullet\Speed.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

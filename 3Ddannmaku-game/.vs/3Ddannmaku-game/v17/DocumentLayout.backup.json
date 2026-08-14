@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7CFF6FED-CA49-DA78-15C5-7B2FE35DF2B1}|Assembly-CSharp.csproj|c:\\users\\ktyuk\\documents\\github\\3ddannmaku-game\\3ddannmaku-game\\assets\\t.k.folder\\scripts\\buller\\nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7CFF6FED-CA49-DA78-15C5-7B2FE35DF2B1}|Assembly-CSharp.csproj|solutionrelative:assets\\t.k.folder\\scripts\\buller\\nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7CFF6FED-CA49-DA78-15C5-7B2FE35DF2B1}|Assembly-CSharp.csproj|c:\\users\\ktyuk\\documents\\github\\3ddannmaku-game\\3ddannmaku-game\\assets\\t.k.folder\\scripts\\bullet\\nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CFF6FED-CA49-DA78-15C5-7B2FE35DF2B1}|Assembly-CSharp.csproj|solutionrelative:assets\\t.k.folder\\scripts\\bullet\\nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7CFF6FED-CA49-DA78-15C5-7B2FE35DF2B1}|Assembly-CSharp.csproj|C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\assets\\t.k.folder\\scripts\\bosscon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -28,24 +32,35 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Nomal.cs",
-              "DocumentMoniker": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
-              "RelativeDocumentMoniker": "Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
-              "ToolTip": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
-              "RelativeToolTip": "Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Bullet\\Nomal.cs",
+              "RelativeDocumentMoniker": "Assets\\T.K.Folder\\Scripts\\Bullet\\Nomal.cs",
+              "ToolTip": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Bullet\\Nomal.cs",
+              "RelativeToolTip": "Assets\\T.K.Folder\\Scripts\\Bullet\\Nomal.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-11T14:21:38.089Z",
+              "WhenOpened": "2026-08-14T12:49:18.879Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Nomal.cs",
+              "DocumentMoniker": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
+              "RelativeDocumentMoniker": "Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
+              "ToolTip": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
+              "RelativeToolTip": "Assets\\T.K.Folder\\Scripts\\Buller\\Nomal.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T14:21:38.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "BossCon.cs",
               "DocumentMoniker": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\BossCon.cs",
               "RelativeDocumentMoniker": "Assets\\T.K.Folder\\Scripts\\BossCon.cs",
               "ToolTip": "C:\\Users\\ktyuk\\Documents\\GitHub\\3Ddannmaku-game\\3Ddannmaku-game\\Assets\\T.K.Folder\\Scripts\\BossCon.cs",
               "RelativeToolTip": "Assets\\T.K.Folder\\Scripts\\BossCon.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-11T13:52:24.043Z"
             }
